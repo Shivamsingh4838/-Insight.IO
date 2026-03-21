@@ -1,9 +1,5 @@
-# **FS Insight Mainpage Assignment**
-
-Welcome to your first step at ERIC Robotics!  
-This assignment is designed to assess your ability to transform a UI/UX design into a fully functional, self-hosted dashboard.
-
-The design you’ll be implementing is our **`Insight.IO`** main dashboard (below). Your goal is to faithfully recreate the layout, components, and interactions shown in the demo.
+#### Welcome to your first step at ERIC Robotics!  
+This assignment is designed to assess your ability to transform a UI/UX design into a fully functional, self-hosted dashboard. The design you’ll be implementing is our **`Insight.IO`** dashboard (below). Your goal is to faithfully recreate the layout, components, and interactions shown in the demo.
 
 (![Insight dashboard](https://gist.github.com/user-attachments/assets/993770ca-b24d-47d6-94c3-8c394490a99a)
 
